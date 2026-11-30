@@ -1,0 +1,16 @@
+timestamp,mode,action,details
+2026-11-10 14:48:18,local,Dataset uploaded,2026-11-10T09-18_export.csv
+2026-11-10 14:51:07,local,Settings changed,mode=local
+2026-11-10 14:52:56,local,Settings changed,mode=local
+2026-11-10 14:53:02,local,Settings changed,mode=local
+2026-11-10 14:53:07,local,Settings changed,mode=local
+2026-11-10 14:53:08,local,Settings changed,mode=local
+2026-11-10 14:53:09,local,Settings changed,mode=local
+2026-11-10 15:10:57,local,Dataset selected,"customer_churn.csv (target=churn, 10 features)"
+2026-11-10 15:11:28,local,Models trained,3 runs on customer_churn.csv; best Logistic Regression (F1 0.865)
+2026-11-10 15:14:46,local,Model registered,churn_classifier v1 (run ceb9486c) @champion
+2026-11-10 15:21:29,databricks,Dataset selected,"customer_churn.csv (target=churn, 9 features)"
+2026-11-10 15:24:02,databricks,Models trained,3 runs on customer_churn.csv; best Logistic Regression (F1 0.860)
+2026-11-11 15:05:26,databricks,Dataset selected,"customer_churn.csv (target=churn, 9 features)"
+2026-11-11 15:15:30,databricks,Models trained,3 runs on customer_churn.csv; best Logistic Regression (F1 0.860)
+2026-11-11 15:17:48,databricks,Model registered,workspace.ml_lifecycle.churn_classifier v1 (run 39707fff) @champion

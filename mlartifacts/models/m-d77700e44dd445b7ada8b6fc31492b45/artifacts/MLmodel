@@ -1,0 +1,42 @@
+artifact_path: file:///D:/Databricks_MLOps_Project_8465/Databricks_MLOps_Project/mlartifacts/models/m-d77700e44dd445b7ada8b6fc31492b45/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.12.3
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - numpy.dtype
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: m-d77700e44dd445b7ada8b6fc31492b45
+model_size_bytes: 727318
+model_uuid: m-d77700e44dd445b7ada8b6fc31492b45
+prompts: null
+run_id: ceb9486cbe2c4d0890792f04a90b213a
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "age", "required": false}, {"type": "double",
+    "name": "tenure_months", "required": false}, {"type": "string", "name": "contract_type",
+    "required": false}, {"type": "string", "name": "internet_service", "required":
+    false}, {"type": "string", "name": "payment_method", "required": false}, {"type":
+    "string", "name": "paperless_billing", "required": false}, {"type": "double",
+    "name": "monthly_charges", "required": false}, {"type": "double", "name": "total_charges",
+    "required": false}, {"type": "double", "name": "support_calls", "required": false},
+    {"type": "string", "name": "customer_id", "required": false}]'
+  outputs: '[{"type": "string", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-11-10 09:41:06.217237'

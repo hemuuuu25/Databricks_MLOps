@@ -1,0 +1,100 @@
+{
+  "features": [
+    "age",
+    "tenure_months",
+    "contract_type",
+    "internet_service",
+    "payment_method",
+    "paperless_billing",
+    "monthly_charges",
+    "total_charges",
+    "support_calls",
+    "customer_id"
+  ],
+  "numeric": {
+    "age": {
+      "min": 18.0,
+      "max": 74.0,
+      "median": 46.0
+    },
+    "tenure_months": {
+      "min": 1.0,
+      "max": 71.0,
+      "median": 36.0
+    },
+    "monthly_charges": {
+      "min": 18.0,
+      "max": 120.0,
+      "median": 64.785
+    },
+    "total_charges": {
+      "min": 32.74,
+      "max": 8253.89,
+      "median": 2042.12
+    },
+    "support_calls": {
+      "min": 0.0,
+      "max": 6.0,
+      "median": 1.0
+    }
+  },
+  "categorical": {
+    "contract_type": [
+      "Month-to-month",
+      "One year",
+      "Two year"
+    ],
+    "internet_service": [
+      "Fiber optic",
+      "DSL",
+      "No"
+    ],
+    "payment_method": [
+      "Electronic check",
+      "Credit card",
+      "Bank transfer",
+      "Mailed check"
+    ],
+    "paperless_billing": [
+      "Yes",
+      "No"
+    ],
+    "customer_id": [
+      "C1000",
+      "C1001",
+      "C1002",
+      "C1003",
+      "C1004",
+      "C1005",
+      "C1006",
+      "C1007",
+      "C1008",
+      "C1009",
+      "C1010",
+      "C1011",
+      "C1012",
+      "C1013",
+      "C1014",
+      "C1015",
+      "C1016",
+      "C1017",
+      "C1018",
+      "C1019",
+      "C1020",
+      "C1021",
+      "C1022",
+      "C1023",
+      "C1024",
+      "C1025",
+      "C1026",
+      "C1027",
+      "C1028",
+      "C1029"
+    ]
+  },
+  "target": "churn",
+  "classes": [
+    "0",
+    "1"
+  ]
+}
